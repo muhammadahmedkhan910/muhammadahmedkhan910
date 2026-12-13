@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Khan
 
-**Senior .NET Developer · Founder of [ToolCatal](https://www.toolcatal.com/)**
+**.NET Developer · Founder of [ToolCatal](https://www.toolcatal.com/)**
 
 I build software end to end — backend systems by profession, and a public
 product of my own on the side.
